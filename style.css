@@ -396,3 +396,5 @@ html[data-lang="ko"] body{word-break:keep-all;overflow-wrap:break-word}
 }
 @media (max-width:560px){.home-hero h1{font-size:36px}}
 @media (prefers-reduced-motion:reduce){.hero-video{display:none}.home-hero{background:#0a1422 url(assets/hero-poster.jpg) center/cover}}
+.factory-address{margin-top:18px;font-size:15px}
+.factory-address strong{display:block;color:var(--ink);margin-bottom:4px}
